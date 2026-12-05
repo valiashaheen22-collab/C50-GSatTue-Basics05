@@ -21,11 +21,31 @@
 #endregion
 #region question 2
 //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why
+//using System;
+
+//class Book
+//{
+//    internal int copiesInStock = 5;
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        Book book = new Book();
+
+//        Console.WriteLine(book.copiesInStock);
+//    }
+//}
+//Reason: The internal access modifier allows a field to be accessed from any class within the same assembly since book and program are in the same assembly
+#endregion
+#region question 3
+//Add a public string Title; field to Book. Set it and print it from Main
 using System;
 
 class Book
 {
-    internal int copiesInStock = 5;
+    public string Title;
 }
 
 class Program
@@ -34,8 +54,9 @@ class Program
     {
         Book book = new Book();
 
-        Console.WriteLine(book.copiesInStock);
+        book.Title = "Clean Code";
+
+        Console.WriteLine(book.Title);
     }
 }
-//Reason: The internal access modifier allows a field to be accessed from any class within the same assembly since book and program are in the same assembly
 #endregion
