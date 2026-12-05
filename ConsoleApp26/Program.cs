@@ -157,6 +157,29 @@
 #endregion
 #region question 8
 //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result
+//using System;
+
+//enum Genre
+//{
+//    Fiction,
+//    NonFiction,
+//    Science
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        string genreText = "Science";
+
+//        Genre genre = (Genre)Enum.Parse(typeof(Genre), genreText);
+
+//        Console.WriteLine(genre);
+//    }
+//}
+#endregion
+#region question 9
+//Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to attempt the conversion.Print "Unknown genre" if it fail
 using System;
 
 enum Genre
@@ -170,11 +193,20 @@ class Program
 {
     static void Main()
     {
-        string genreText = "Science";
+        string genreText = "Mystery";
 
-        Genre genre = (Genre)Enum.Parse(typeof(Genre), genreText);
+        Genre genre;
 
-        Console.WriteLine(genre);
+        bool result = Enum.TryParse(genreText, out genre);
+
+        if (result == false)
+        {
+            Console.WriteLine("Unknown genre");
+        }
+        else
+        {
+            Console.WriteLine(genre);
+        }
     }
 }
 #endregion
