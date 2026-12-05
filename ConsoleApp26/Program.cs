@@ -41,11 +41,39 @@
 #endregion
 #region question 3
 //Add a public string Title; field to Book. Set it and print it from Main
+//using System;
+
+//class Book
+//{
+//    public string Title;
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        Book book = new Book();
+
+//        book.Title = "Clean Code";
+
+//        Console.WriteLine(book.Title);
+//    }
+//}
+#endregion
+#region question 4
+//Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book, assign it Genre.Science, and print it
 using System;
+
+enum Genre
+{
+    Fiction,
+    NonFiction,
+    Science
+}
 
 class Book
 {
-    public string Title;
+    public Genre Genre { get; set; }
 }
 
 class Program
@@ -54,9 +82,9 @@ class Program
     {
         Book book = new Book();
 
-        book.Title = "Clean Code";
+        book.Genre = Genre.Science;
 
-        Console.WriteLine(book.Title);
+        Console.WriteLine(book.Genre);
     }
 }
 #endregion
