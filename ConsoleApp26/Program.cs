@@ -111,6 +111,29 @@
 #endregion
 #region question 6
 //Given int genreNumber = 1;, cast it into a Genre value and print the result.
+//using System;
+
+//enum Genre
+//{
+//    Fiction,
+//    NonFiction,
+//    Science
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        int genreNumber = 1;
+
+//        Genre genre = (Genre)genreNumber;
+
+//        Console.WriteLine(genre);
+//    }
+//}
+#endregion
+#region question 7
+//Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it
 using System;
 
 enum Genre
@@ -124,11 +147,11 @@ class Program
 {
     static void Main()
     {
-        int genreNumber = 1;
+        Genre genre = Genre.Fiction;
 
-        Genre genre = (Genre)genreNumber;
+        string genreText = genre.ToString();
 
-        Console.WriteLine(genre);
+        Console.WriteLine(genreText);
     }
 }
 #endregion
