@@ -90,6 +90,27 @@
 #endregion
 #region question 5
 //Using the Genre enum above, print the underlying int value of Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int
+//using System;
+
+//enum Genre
+//{
+//    Fiction,
+//    NonFiction,
+//    Science
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        Console.WriteLine((int)Genre.Fiction);
+//        Console.WriteLine((int)Genre.NonFiction);
+//        Console.WriteLine((int)Genre.Science);
+//    }
+//}
+#endregion
+#region question 6
+//Given int genreNumber = 1;, cast it into a Genre value and print the result.
 using System;
 
 enum Genre
@@ -103,9 +124,11 @@ class Program
 {
     static void Main()
     {
-        Console.WriteLine((int)Genre.Fiction);
-        Console.WriteLine((int)Genre.NonFiction);
-        Console.WriteLine((int)Genre.Science);
+        int genreNumber = 1;
+
+        Genre genre = (Genre)genreNumber;
+
+        Console.WriteLine(genre);
     }
 }
-#region
+#endregion
